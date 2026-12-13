@@ -245,13 +245,12 @@ sudo systemctl enable zabbix-agent
 
 ### 📸 Скриншоты Задания 2
 
-| № | Описание | Файл |
+| № | Описание | Скриншот |
 |---|---|---|
-| 7 | Конфиг `zabbix_agentd.conf` (Server / ServerActive / Hostname) | `screenshots/07_agent_conf.png` |
-| 8 | Лог агента (`connected to 10.128.0.5:10051`) | `screenshots/08_agent_log.png` |
-| 9 | Список хостов (оба ZBX зелёные) | `screenshots/09_hosts_list.png` |
-| 10 | Monitoring → Latest data (метрики обоих хостов) | `screenshots/10_latest_data.png` |
-
+| 7 | Конфиг `zabbix_agentd.conf` (Server / ServerActive / Hostname) | ![agent_conf](screenshots/07_agent_conf.png) |
+| 8 | Лог агента (`connected to 10.128.0.5:10051`) | ![agent_log](screenshots/08_agent_log.png) |
+| 9 | Список хостов (оба ZBX зелёные) | ![hosts_list](screenshots/09_hosts_list.png) |
+| 10 | Monitoring → Latest data (метрики обоих хостов) | ![latest_data](screenshots/10_latest_data.png) |
 ---
 
 ## ✅ Итог
